@@ -107,3 +107,9 @@ docker inspect <container-name>
 For local PHP tests (if PHP, Composer and dependencies are installed): `php artisan test --compact`. Tests use an in-memory SQLite database so they cannot alter the Compose MySQL data.
 
 This is the **Project Preparation** version: the app and deployment remain intentionally small so a competition variant can change ports, service names, database names, volume names, or the displayed title without introducing a different platform.
+
+---
+
+## Implementation Status (Raffi Setiawan Putra)
+
+Deployed and verified on Ubuntu Server 24.04 LTS (VirtualBox) using Docker Compose (`nginx`, `app` PHP-FPM, `db` MySQL 8.4), persistent volume, and full CRUD testing. See [DEPLOYMENT_NOTES.md](DEPLOYMENT_NOTES.md) for topology and verification details.
